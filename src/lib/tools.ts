@@ -99,4 +99,13 @@ export const tools: ToolItem[] = [
     slug: "mongodb-query-builder",
     createdAt: "2026-12-18",
   },
+  {
+    title: "SQL to ERD",
+    desc: "Turn MySQL CREATE TABLE scripts into Mermaid ER diagrams, then export PNG, SVG, or an editable draw.io file.",
+    conceptTitle: "What is an ERD?",
+    conceptSummary: "An entity relationship diagram shows database tables, their columns, and how primary and foreign keys connect them.",
+    tag: "Database",
+    slug: "sql-erd",
+    createdAt: "2026-12-19",
+  },
 ];

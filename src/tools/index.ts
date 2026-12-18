@@ -8,6 +8,7 @@ import JsonViewerTool from "./jsonviewer";
 import JwtTool from "./jwt";
 import K6Generator from "./k6-generator";
 import MongodbQueryBuilder from "./mongodb-query-builder";
+import SqlErd from "./sql-erd";
 import UtcCalculator from "./utc-calculator";
 import UrlTool from "./url";
 
@@ -26,4 +27,5 @@ export const toolPages: Record<string, ComponentType<ToolComponentProps>> = {
   "cron-generator": CronGenerator,
   "utc-unix-calculator": UtcCalculator,
   "mongodb-query-builder": MongodbQueryBuilder,
+  "sql-erd": SqlErd,
 };

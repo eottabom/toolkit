@@ -14,10 +14,12 @@
     "bump:package": "node scripts/bump-package-version.mjs"
   },
   "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
     "@radix-ui/react-slot": "^1.0.2",
     "@radix-ui/react-switch": "^1.0.3",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
+    "mermaid": "^11.17.2",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3",
