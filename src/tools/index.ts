@@ -7,6 +7,7 @@ import JavaMemoryCalculator from "./java-memory-calculator";
 import JsonViewerTool from "./jsonviewer";
 import JwtTool from "./jwt";
 import K6Generator from "./k6-generator";
+import MongodbQueryBuilder from "./mongodb-query-builder";
 import UtcCalculator from "./utc-calculator";
 import UrlTool from "./url";
 
@@ -24,4 +25,5 @@ export const toolPages: Record<string, ComponentType<ToolComponentProps>> = {
   "k6-generator": K6Generator,
   "cron-generator": CronGenerator,
   "utc-unix-calculator": UtcCalculator,
+  "mongodb-query-builder": MongodbQueryBuilder,
 };

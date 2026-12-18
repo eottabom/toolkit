@@ -90,4 +90,13 @@ export const tools: ToolItem[] = [
     slug: "utc-unix-calculator",
     createdAt: "2026-03-04",
   },
+  {
+    title: "MongoDB Query Builder",
+    desc: "Paste a JSON document and build MongoDB find filters, projections, sorts, and aggregation pipelines.",
+    conceptTitle: "What is a MongoDB query?",
+    conceptSummary: "A MongoDB query is a JSON-like document that uses operators such as $gt, $in, and $regex to select, shape, and aggregate documents in a collection.",
+    tag: "Database",
+    slug: "mongodb-query-builder",
+    createdAt: "2026-12-18",
+  },
 ];
